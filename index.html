@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <div class="profile-card" id="profileCard" data-course="PPIS">
+
+        <div class="profile-header">
+            <div class="avatar">S</div>
+            <h2 id="studentName">Shahd Ahmed</h2>
+            <p class="student-info">University Student</p>
+        </div>
+
+        <div class="profile-body">
+            <h3>About Me</h3>
+            <p id="about">
+                I am a student interested in technology and programming.
+            </p>
+
+            <h3>My Skills</h3>
+            <div class="skills" id="skillsContainer">
+                <!-- Skills will be added using JavaScript -->
+            </div>
+
+            <p id="courseInfo"></p>
+
+            <p id="status">Profile is ready!</p>
+
+            <div class="buttons">
+                <button id="changeBtn">Change Name</button>
+                <button id="highlightBtn">Highlight Card</button>
+                <button id="removeBtn">Remove Highlight</button>
+                <button id="moreBtn">Show More</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
